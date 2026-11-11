@@ -1,0 +1,34 @@
+<!--Lab 2 - Task 2 - ex 3-->
+{% extends "genti/baza.html" %}
+<!--Lab 2 - Task 2 - ex 8-->
+{% load static %}
+
+{% block titlu %}
+Pagina principala
+{% endblock %}
+
+{% block continut %}
+    <h1>Bine ati venit pe Veloura, site-ul vostru favorit!</h1>
+    <!--Lab 2 - Task 2 - ex 8-->
+    <img
+      src="{% static 'genti/imagini/index.jpg' %}"
+      alt="Colectie de genti Veloura"
+    >
+    <p>
+        Proiectul reprezinta un magazin online specializat in comercializarea gentilor.
+        Site-ul va prezenta mai multe categorii de produse, potrivite pentru orice ocazie.
+    </p>
+    <!--Lab 2 - Task 2 - ex 4-->
+    <section id="recomandari">
+      <h2>Recomandarile noastre</h2>
+      <p1>Aici vor fi prezentate produsele de top ale magazinului.</p1>
+    </section>
+    <section id="categorii">
+      <h2>Categoriile disponibile</h2>
+      <p1>Aici vor fi prezentate principalele categorii.</p1>
+    </section>
+    <section id="oferte">
+      <h2>Oferte</h2>
+      <p2>Aici vor fi prezentate ofertele, dupa disponibilitate.</p2>
+    </section>
+{% endblock %}

@@ -1,0 +1,21 @@
+# Mediul virtual
+venv/
+
+# Fisiere Python generate automat
+__pycache__/
+*.py[cod]
+
+# Variabile secrete
+.env
+
+# Fisiere incarcate prin admin
+media/
+
+# Fisiere macOS si editor
+.DS_Store
+.vscode/
+
+# Fisiere temporare
+*.log
+
+db.sqlite3

@@ -1,0 +1,26 @@
+<!--Lab 2 - Task 2 - ex 7-->
+{% extends "genti/baza.html" %}
+<!--Lab 2 - Task 2 - ex 8-->
+{% load static %}
+
+{% block titlu %} Despre {% endblock %}
+{% block continut %}
+  <h1> Despre noi </h1>
+  <!--Lab 2 - Task 2 - ex 8-->
+  <img
+    src="{% static 'genti/imagini/despre.jpg' %}"
+    alt="Magazinul Veloura"
+  >
+  <section>
+    <h2> Povestea magazinului </h2>
+    <p1>
+        Veloura este un magazin online specializat in comercializarea gentilor pentru diferite stiluri si ocazii.
+    </p1>
+  </section>
+  <section>
+    <h2> Misiunea si valorile magazinului </h2>
+    <p1>
+        Ne propunem sa oferim produse de calitate si o experienta placuta clientilor nostri.
+    </p1>
+  </section>
+{% endblock %}

@@ -1,0 +1,92 @@
+/*Lab 2 - Task 2 - ex 5*/
+body {
+  font-family: Arial, sans-serif;
+  background-color: #dad5f1;
+  color: #2f2034;
+  margin: 0;
+}
+header {
+  background-color: #662c6f;
+  color: rgb(239, 203, 233);
+  padding: 20px 20px 10px 20px;
+}
+header h1 {
+  margin-top: 10px;
+  margin: bottom 1px;
+  text-align: center;
+  font-size: 40px;
+}
+main {
+  padding: 22px;
+  margin-top: 5px;
+  min-height: 500px;
+}
+main img {
+  display: block;
+  max-width: 500px;
+  margin: 10px auto;
+  height: auto;
+  margin-bottom: 30px;
+}
+footer {
+  background-color: #662c6f;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+}
+footer p {
+  padding: 0;
+}
+
+/*meniu*/
+nav ul {
+  list-style: none;
+  margin: 0px;
+  padding: 0;
+}
+nav > ul {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+}
+nav li {
+  position: relative;
+}
+nav a {
+  display: block;
+  padding: 12px 20px;
+  color: rgb(247, 228, 246);
+  background-color: #78428f;
+  text-decoration: none;
+}
+nav a:hover {
+  background-color: #a569bd;
+}
+
+/*submeniu*/
+nav li ul {
+  display: none;
+  position: absolute;
+  min-width: 200px;
+}
+nav li:hover > ul {
+  display: block;
+}
+nav li ul a {
+  background-color: #78428f;
+}
+
+/*afisare telefon*/
+@media screen and (max-width: 700px) {
+  nav > ul {
+      display: block;
+  }
+  nav li ul {
+      position: static;
+      min-width: auto;
+  }
+  main {
+      padding: 15px;
+  }
+}

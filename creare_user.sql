@@ -1,0 +1,15 @@
+CREATE USER genti_user
+WITH ENCRYPTED PASSWORD 'PAROLA';
+
+ALTER SCHEMA public OWNER TO genti_user;
+
+GRANT ALL PRIVILEGES
+ON DATABASE "GENTI"
+TO genti_user;
+
+GRANT ALL PRIVILEGES
+ON SCHEMA public
+TO genti_user;
+
+ALTER ROLE genti_user
+SET search_path = public;

@@ -1,0 +1,23 @@
+<!--Lab 2 - Task 2 - ex 7-->
+{% extends "genti/baza.html" %}
+
+{% block titlu %} Produse {% endblock %}
+{% block continut %}
+    <h1>Produse</h1>
+    {% if eroare %}
+        <p style="color: red;">{{ eroare }}</p>
+    {% elif pagina %}
+        <span>
+            Pagina {{ pagina.number }} din {{ pagina.paginator.num_pages }}.
+        </span>
+        {% for prod in pagina.object_list %}
+            <p>{{ prod }}</p>
+        {% endfor %}
+        {% if pagina.has_previous %}
+            <a href="?pagina={{ pagina.previous_page_number }}"> « Anterior </a>
+        {% endif %}
+        {% if pagina.has_next %}
+        <a href="?pagina={{ pagina.next_page_number }}"> Urmator » </a>
+        {% endif %}
+    {% endif %}
+{% endblock %}

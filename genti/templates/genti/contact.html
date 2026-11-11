@@ -1,0 +1,17 @@
+<!--Lab 2 - Task 2 - ex 7-->
+{% extends "genti/baza.html" %}
+
+{% block titlu %} Contact {% endblock %}
+{% block continut %}
+  <h1> Contact </h1>
+  <section>
+    <h2> Date de contact </h2>
+    <p> Telefon: {{date_firma.telefon}} </p>
+    <p> Email: {{date_firma.email}} </p>
+    <p> Adresa: {{date_firma.adresa}} </p>
+  </section>
+  <section>
+    <h2> Program </h2>
+    <p> {{date_firma.program}} </p>
+  </section>
+{% endblock %}

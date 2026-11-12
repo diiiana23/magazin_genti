@@ -438,3 +438,19 @@ from django.shortcuts import redirect
 def redirectionare_index(request):
   messages.success(request, "Ai fost redirectionat!")
   return redirect('index')
+
+
+
+
+#Curs 7
+from django.core.mail import send_mail
+#trimite_email()
+def trimite_email():
+    send_mail(
+        subject='Salutare!',
+        message='Salut. Ce mai faci?',
+        html_message='<h1>Salut</h1><p>Ce mai faci?</p>',
+        from_email='dianaalexandrescu991@gmail.com',
+        recipient_list=['dianaalexandrescu991@gmail.com'],
+        fail_silently=False,
+    )

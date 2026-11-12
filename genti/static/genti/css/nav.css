@@ -20,6 +20,7 @@ main {
   padding: 22px;
   margin-top: 5px;
   min-height: 500px;
+  margin-bottom: 10px;
 }
 main img {
   display: block;

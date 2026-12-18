@@ -1,0 +1,10 @@
+{% extends "genti/baza.html" %}
+
+{% block titlu %}Detalii eveniment{% endblock %}
+
+{% block continut %}
+  <h1>{{ eveniment.nume }}</h1>
+  <p>Descriere: {{ eveniment.descriere }}</p>
+  <p>Data incepere: {{ eveniment.data_incepere }}</p>
+  <p>Data final: {{ eveniment.data_final }}</p>
+{% endblock %}

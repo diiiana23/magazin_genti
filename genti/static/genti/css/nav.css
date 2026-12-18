@@ -78,6 +78,13 @@ nav li ul a {
   background-color: #78428f;
 }
 
+.utilizator-logat {
+  margin: 10px 0 0;
+  text-align: center;
+  color: rgb(239, 203, 233);
+  font-size: 15px;
+}
+
 /*afisare telefon*/
 @media screen and (max-width: 700px) {
   nav > ul {
@@ -90,4 +97,41 @@ nav li ul a {
   main {
       padding: 15px;
   }
+}
+
+
+/* Lab 5 - Task 1 */
+.messages {
+  list-style: none;
+  margin: 15px;
+}
+.messages li {
+  padding: 12px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.messages .debug {
+  background-color: #e8e8e8;
+  color: #444444;
+}
+
+.messages .info {
+  background-color: #dce8f7;
+  color: #244b74;
+}
+
+.messages .success {
+  background-color: #dff2df;
+  color: #286128;
+}
+
+.messages .warning {
+  background-color: #fff1c7;
+  color: #745500;
+}
+
+.messages .fail {
+  background-color: #f7d8e6;
+  color: #8a204f;
 }

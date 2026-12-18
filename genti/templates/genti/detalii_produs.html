@@ -1,0 +1,13 @@
+{% extends "genti/baza.html" %}
+
+{% block titlu %}Detalii produs{% endblock %}
+
+{% block continut %}
+  <h1>Detalii produs</h1>
+  <p>Descriere: {{ produs.descriere }}</p>
+  <p>Brand: {{ produs.brand }}</p>
+  <p>Pret: {{ produs.pret }}</p>
+  <p>Culoare: {{ produs.culoare }}</p>
+  <p>Material: {{ produs.material }}</p>
+  <p>Sex: {{ produs.sex }}</p>
+{% endblock %}

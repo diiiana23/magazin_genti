@@ -1,0 +1,23 @@
+{% extends "genti/baza.html" %}
+
+{% block titlu %}Eroare 403{% endblock %}
+
+{% block continut %}
+  {% if user.is_authenticated %}
+    <p>Salut {{ user.username }}</p>
+  {% else %}
+    <p>Salut preastimate anonim</p>
+  {% endif %}
+  <h1>
+    {% if titlu %}
+      {{ titlu }}
+    {% else %}
+      Eroare 403
+    {% endif %}
+  </h1>
+  <p>{{ mesaj_personalizat }}</p>
+  <p>Numar accesari ale paginii 403: {{ nr_accesari_403 }}</p>
+  {% if nr_accesari_403 > n_max_403 %}
+    <p style="color: red;"> Atentie! Ai accesat pagina 403 de prea multe ori. </p>
+  {% endif %}
+{% endblock %}

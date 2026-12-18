@@ -1,0 +1,22 @@
+<!-- Lab 6 - Task - ex 5 -->
+{% extends "genti/baza.html" %}
+{% block titlu %}Profil{% endblock %}
+
+{% block continut %}
+  <h1>Profilul meu</h1>
+  <h2>Date utilizator</h2>
+  <p>Username: {{ date_utilizator.username }}</p>
+  <p>Email: {{ date_utilizator.email }}</p>
+  <p>Nume: {{ date_utilizator.nume }}</p>
+  <p>Telefon: {{ date_utilizator.telefon }}</p>
+  <p>Tara: {{ date_utilizator.tara }}</p>
+  <p>Oras: {{ date_utilizator.oras }}</p>
+  <p>Strada: {{ date_utilizator.strada }}</p>
+  {% if date_profil %}
+    <h2>Date profil</h2>
+    <p>Judet: {{ date_profil.judet }}</p>
+    <p>Cod postal: {{ date_profil.cod_postal }}</p>
+  {% endif %}
+  <p> <a href="{% url 'schimbare_parola' %}">Schimba parola</a> </p>
+  <p> <a href="{% url 'modificare_date' %}">Modifica datele</a> </p>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "genti/baza.html" %}
+
+{% block titlu %}Detalii categorie{% endblock %}
+
+{% block continut %}
+  <h1>{{ categorie.nume }}</h1>
+  <p>Descriere: {{ categorie.descriere }}</p>
+  <p>Culoare: {{ categorie.culoare }}</p>
+  <p>Activa: {{ categorie.este_activa }}</p>
+{% endblock %}

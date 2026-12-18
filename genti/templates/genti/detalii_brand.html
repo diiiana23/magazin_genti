@@ -1,0 +1,10 @@
+{% extends "genti/baza.html" %}
+
+{% block titlu %}Detalii brand{% endblock %}
+
+{% block continut %}
+  <h1>{{ brand.nume }}</h1>
+  <p>Descriere: {{ brand.descriere }}</p>
+  <p>Site oficial: {{ brand.site_oficial }}</p>
+  <p>Email: {{ brand.email_contact }}</p>
+{% endblock %}

@@ -37,10 +37,28 @@
           <li> <a href="{% url 'istoric' %}"> Istoric </a> </li>
           <li> <a href="{% url 'contact' %}"> Contact </a> </li>
           <li> <a href="{% url 'cos_virtual' %}"> Cos </a> </li>
-
+          <li><a href="{% url 'inregistrare' %}">Inregistrare</a></li>
+          {% if user.is_authenticated %}
+            <li><a href="{% url 'logout' %}">Logout</a></li>
+          {% else %}
+            <li><a href="{% url 'login' %}">Login</a></li>
+          {% endif %}
         </ul>
       </nav>
+    {% if user.is_authenticated %}
+      <p class="utilizator-logat"> Logat ca: {{ user.username }} </p>
+    {% endif %}
     </header>
+
+    <!-- Lab 5 - Task 1 -->
+    {% if messages %}
+    <ul class="messages">
+      {% for message in messages %}
+        <li class="{{ message.tags }}"> {{ message }} </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+
     <main>
       {% block continut %}
       {% endblock %}

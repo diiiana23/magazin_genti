@@ -1,0 +1,12 @@
+{% extends "genti/baza.html" %}
+
+{% block titlu %}Detalii oferta{% endblock %}
+
+{% block continut %}
+  <h1>{{ oferta.tip }}</h1>
+
+  <p>Descriere: {{ oferta.descriere }}</p>
+  <p>Discount: {{ oferta.discount }}</p>
+  <p>Data inceput: {{ oferta.data_inceput }}</p>
+  <p>Data final: {{ oferta.data_final }}</p>
+{% endblock %}

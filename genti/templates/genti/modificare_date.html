@@ -1,0 +1,13 @@
+<!-- Lab 6 - Task - ex 5 -->
+{% extends "genti/baza.html" %}
+
+{% block titlu %}Modificare date{% endblock %}
+
+{% block continut %}
+  <h1>Modificare date</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Salveaza modificarile</button>
+  </form>
+{% endblock %}

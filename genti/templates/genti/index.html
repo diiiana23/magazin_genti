@@ -31,4 +31,9 @@ Pagina principala
       <h2>Oferte</h2>
       <p2>Aici vor fi prezentate ofertele, dupa disponibilitate.</p2>
     </section>
+    {% if mesaje %}
+      {% for mesaj in mesaje %}
+          <p>{{ mesaj }}</p>
+      {% endfor %}
+    {% endif %}
 {% endblock %}

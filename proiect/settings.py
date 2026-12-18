@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'genti.apps.GentiConfig',
+    "django.contrib.sitemaps",
 ]
 
 MIDDLEWARE = [
@@ -53,10 +54,12 @@ MIDDLEWARE = [
     'genti.middleware.MiddlewareIP',
 ]
 
+#Lab 5 - Task 1
 from django.contrib.messages import constants as message_constants
 
 MESSAGE_STORAGE = 'django.contrib.messages.storage.session.SessionStorage'
-# #Personalizarea nivelurilor de mesaje:
+MESSAGE_LEVEL = message_constants.DEBUG
+
 MESSAGE_TAGS = {
     message_constants.DEBUG: 'debug',
     message_constants.INFO: 'info',
@@ -70,7 +73,8 @@ ROOT_URLCONF = 'proiect.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        #Lab 4 - Task admin - ex 9
+        'DIRS': [BASE_DIR / "templates"],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -161,10 +165,30 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 EMAIL_HOST_USER = 'dianaalexandrescu911@gmail.com'
-EMAIL_HOST_PASSWORD = 'rhqgyfjxlsmyesly'
+EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD")
 DEFAULT_FROM_EMAIL = 'Da-Boss <test.tweb.node@gmail.com>'
 
 
 #Lab 3 - Task 1
 MEDIA_URL = "/media/"
 MEDIA_ROOT = BASE_DIR / "media"
+
+#Lab 6 - Task
+AUTH_USER_MODEL = "genti.Utilizator"
+
+# Lab 8 - Task 1
+N_MAX_403 = 5
+
+# Lab 9 - Task 2
+INTERVAL_STERGERE_UTILIZATORI = 2
+VECHIME_UTILIZATOR_NECONFIRMAT = 10
+
+ZI_NEWSLETTER = "wednesday"
+ORA_NEWSLETTER = "12:00"
+VECHIME_UTILIZATOR_NEWSLETTER = 5
+
+INTERVAL_VERIFICARE_STOC = 5
+LIMITA_STOC = 3
+
+ZI_VERIFICARE_OFERTE = "thursday"
+ORA_VERIFICARE_OFERTE = "16:30"

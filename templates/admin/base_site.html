@@ -1,0 +1,17 @@
+<!-- Lab 4 - Task admin - ex 9 -->
+{% extends "admin/base_site.html" %}
+{% load static %}
+
+{% block extrastyle %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'genti/css/admin.css' %}">
+{% endblock %}
+
+{% block branding %}
+  <h1 id="site-name">
+    <a href="{% url 'admin:index' %}">
+      <img src="{% static 'genti/imagini/logo.jpg' %}" alt="Sigla Veloura">
+      {{ site_header }}
+    </a>
+  </h1>
+{% endblock %}
